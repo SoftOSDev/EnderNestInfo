@@ -1774,5 +1774,13 @@
     "is_online": true,
     "version": "1.21.11",
     "hostname": "fwq.l-w.top"
+  },
+  {
+    "time": "2026-12-23T21:34:08Z",
+    "online": 0,
+    "max": 0,
+    "is_online": false,
+    "version": "Offline",
+    "hostname": "mc.l-w.top"
   }
 ]
