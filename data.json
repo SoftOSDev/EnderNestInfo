@@ -1806,5 +1806,13 @@
     "is_online": false,
     "version": "Offline",
     "hostname": "mc.l-w.top"
+  },
+  {
+    "time": "2026-12-24T20:57:26Z",
+    "online": 0,
+    "max": 0,
+    "is_online": false,
+    "version": "Offline",
+    "hostname": "mc.l-w.top"
   }
 ]
