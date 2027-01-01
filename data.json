@@ -2054,5 +2054,13 @@
     "is_online": true,
     "version": "1.21.11",
     "hostname": "fwq.l-w.top"
+  },
+  {
+    "time": "2027-01-01T20:37:58Z",
+    "online": 0,
+    "max": 2026,
+    "is_online": true,
+    "version": "1.21.11",
+    "hostname": "fwq.l-w.top"
   }
 ]
