@@ -2078,5 +2078,13 @@
     "is_online": true,
     "version": "TheNullSMO 1.21.11",
     "hostname": "fwq.l-w.top"
+  },
+  {
+    "time": "2027-01-02T15:46:03Z",
+    "online": 0,
+    "max": 2026,
+    "is_online": true,
+    "version": "TheNullSMO 1.21.11",
+    "hostname": "fwq.l-w.top"
   }
 ]
